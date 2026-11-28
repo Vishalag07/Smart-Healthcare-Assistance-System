@@ -419,7 +419,7 @@ export default function LandingPage({ setView, onSelectDoctorForBooking }) {
               className="mn-btn mn-btn-teal" 
               style={{ padding: '14px 30px', fontSize: '16px' }}
             >
-              <i className="fa-solid fa-right-to-bracket"></i> Sign In to Smart Healthcare Assistance System
+              <i className="fa-solid fa-right-to-bracket"></i> Sign In to ArogyaSaarthi
             </button>
             <a 
               href="#assistant" 
@@ -442,8 +442,8 @@ export default function LandingPage({ setView, onSelectDoctorForBooking }) {
                   <i className="fa-solid fa-hospital-user"></i>
                 </div>
                 <div className="mn-brand-text">
-                  <div className="mn-brand-title" style={{ color: '#ffffff' }}>Smart <span style={{ color: '#2dd4bf' }}>Healthcare</span></div>
-                  <div className="mn-brand-subtitle" style={{ color: '#94a3b8' }}>Assistance System</div>
+                  <div className="mn-brand-title" style={{ color: '#ffffff' }}>Arogya <span style={{ color: '#2dd4bf' }}>Saarthi</span></div>
+                  <div className="mn-brand-subtitle" style={{ color: '#94a3b8' }}>Healthcare Assistance</div>
                 </div>
               </div>
               <p style={{ fontSize: '13.5px', lineHeight: 1.6, color: '#94a3b8', maxWidth: '320px' }}>
@@ -482,7 +482,7 @@ export default function LandingPage({ setView, onSelectDoctorForBooking }) {
           </div>
 
           <div style={{ paddingTop: '24px', borderTop: '1px solid #1e293b', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '12px', fontSize: '12.5px' }}>
-            <p style={{ margin: 0 }}>&copy; {new Date().getFullYear()} Smart Healthcare Assistance System. All rights reserved. Intelligent care. Connected healthcare.</p>
+            <p style={{ margin: 0 }}>&copy; {new Date().getFullYear()} ArogyaSaarthi. All rights reserved. Intelligent care. Connected healthcare.</p>
             <p style={{ margin: 0, color: '#64748b' }}>Preliminary AI guidance only. In an emergency, dial 911 / 112 / 108 immediately.</p>
           </div>
         </div>

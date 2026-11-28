@@ -14,8 +14,8 @@ export default function Navbar({ currentView, setView, user, onLogout }) {
               <i className="fa-solid fa-hospital-user"></i>
             </div>
             <div className="mn-brand-text">
-              <div className="mn-brand-title">Smart <span style={{ color: '#0d9488' }}>Healthcare</span></div>
-              <div className="mn-brand-subtitle">Assistance System</div>
+              <div className="mn-brand-title">Arogya <span style={{ color: '#0d9488' }}>Saarthi</span></div>
+              <div className="mn-brand-subtitle">Healthcare Assistance</div>
             </div>
           </div>
 
